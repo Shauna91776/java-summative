@@ -1,0 +1,97 @@
+Question 1:
+
+Encapsulation as seen in the Vehicle class, ensures that its attributes (licensePlate, ownerName, color, province) cannot
+be directly accessed by external components. This is done by way of initializing every field using the private access modifier
+It can be accessed by way of getter and setter methods. This ensures that the data is hidden ,and if needed,
+validated. It would be problematic when an external component can directly access, which can lead to more additional
+issues in the code, as well as not validating the data a class' fields contains.
+
+Abstraction in the HeavyVehicle class, shows only the essential features of a class, usually a method, while
+simultaneously hiding on how these two methods are being implemented, as shown as in the getTollRate() and
+getFreightClass() methods, there are no curly braces, all these methods are written in a single line. Abstraction
+hides the complexity of the code,and can allow for decoupling to occur.Without the use of abstraction, the features
+would be much more complex,and therefore making it not very user-friendly.
+
+Inheritance, as seen with the HeavyVehicle class, by the extends keyword followed by its superclass Vehicle. This allows
+the former class to access the fields and methods of its superclass. What it does is that it allows reusability of code
+form the parent class, to prevent code redundancy, in addition to allow the subclass to implement its own unique
+implementation.
+
+This is shown in the super constructor, which calls the Vehicle class constructorIf inheritance did not
+exist, the developer would be forced to rewrite the same line of code multiple
+times, making it very time-consuming, and making the codebase needlessly complex.
+
+Polymorphism, as seen in the HeavyVehicle class, allows the HeavyVehicle class, in addition to the LightVehicle class,
+to allow the user to override either built-in methods or concrete methods from the superclass, to allow unique
+implementation of the similar method in the subclass.
+
+This is shown in the HeavyVehicle class, where the toString method overrides the same method from the Vehicle class,
+which again, overrides, the built-in method. Without polymorphism, it forces the developer to keep writing unique methods
+for each class, plus considering that other OOP concepts, like abstraction and inheritance cannot take place,
+if not take place effectively, making programming much more difficult
+
+Question 2:
+
+The main reason why the problem statement is not enough to begin writing code, is the fact it is too simplistic
+and vague. Usually a problem statement answers at least four questions. The context is the application itself so that
+they can watch and subscribe content. The users can be either  businesses or individuals. Create an application that can
+allow a user to watch videos of their preference,and subscribe to their preferred content creators for future refence to
+the topic in question. Two main constraints come in to factor here: ensuring that the application can support multiple users
+simultaneously, and ensure that the users can have an easy experience using it.
+
+How a problem statement can help developers in their project's implementation: It avoids scope debt - where the team
+exclusively focuses on solving their main idea of a project, and avoid diverting on non-essential features.
+
+It acts as guideline compass, where it directs all people involved: the developers, the managers, and the investors,
+to guide their efforts and actions to create a user-focuses product.
+
+Question 3:
+
+Unit testing is a programming concept which developers use as a guideline on how exactly to execute their codebase.
+The main reason why checking the codebase and compilation are insufficient, is that it give the developer an incomplete
+idea on how well their codebase runs against test cases. For example, the code would crash if there wasn't a test case
+to see how many users can use the application without crashing
+
+TDD, or test driven development in full is a software engineering concept whereby test cases are written before any
+implementation of code takes place. How it differs, in comparison to testing in conclusion of a project, is that whatever
+test cases can be found in the beginning, it forces the developer to perform their coding tasks in such a way to ensure that
+the test cases pass, while if the opposite takes place, plenty of test cases can be overlooked. For the classmate,
+it would give her a much better idea on what her codebase should or should not have, and act accordingly.
+
+Question 4:
+
+One guarrantee that ab abstract method can do that a concrete method cannot do is that it does not have any implemetation,
+unless overriden by a similar method on subclasses of the Subscriber class. How it can go wrong is that it will cause an
+error, due to the fact that there is no implemetation that take place, since there's not a concrete method that an
+abstarct method can reference its own implemenation
+
+For example: Ab abstract class called Shape, which has two abstract methods: area() and perimeter()
+
+In its subclasses, there is no methods that override the two abstract methods, (@Override area() and @Override perimeter)
+which will cause and error in runtime, since there is no implementation that take place to being with.
+
+Question 5:
+
+In my group, we did OOP with a combination of socket programming, with sockets for both the client and server files
+communicate together. We did three of the four OOP concepts, without inheritence. We also creted a couple of classes that
+handled the sending of client requests and server responses, depending on the client command in question, respectively.
+
+The way we applied OOP is that by way for abstraction, we created an interface in which our codebase to run our movement
+commands (left, right, forward, back).
+
+Another thing we implemented is by how we configured our codebase by way of using several JSON and Gson libraries, and
+using a couple of classes to turn these configurations to JsonStrings to transfer them to the relevant file.
+
+We also used the Gson library to send requests to the server, which converts the request, from the client's perspective
+is a string, inputted on the terminal. the request goes to a RequestHandler class, in which the request gets formatted
+to a map format, which the servewr reads and understands the sender's request depending on the nature of the request in
+question. This is done by way of using JSON libraries and conditional statements, and therefoe is sent to the server.
+
+When the server sends a response, the response is sent to the ResponseParser class, which turns the response, which is
+in a map format, and reverts it to a format that the client can understand. and is sent to the user.
+
+Also, since in the Robot Worlds project, there was a ClentHandler class, that can allow the codebase to handle multiple
+users simultaneously. Itr can allow users to connect to the server by way of the server's IP address.
+
+WE tested both manually and by way of TDD, to ensure that our codebase ran the way we wanted to.
+
